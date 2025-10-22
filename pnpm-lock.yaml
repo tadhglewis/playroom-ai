@@ -13,7 +13,7 @@ importers:
         version: 1.2.6(zod@3.24.2)
       '@hono/node-server':
         specifier: ^1.14.0
-        version: 1.14.0(hono@4.7.6)
+        version: 1.14.0(hono@4.10.2)
       ai:
         specifier: ^4.3.2
         version: 4.3.2(react@19.1.0)(zod@3.24.2)
@@ -21,8 +21,8 @@ importers:
         specifier: ^16.4.7
         version: 16.4.7
       hono:
-        specifier: ^4.7.6
-        version: 4.7.6
+        specifier: ^4.10.2
+        version: 4.10.2
       openid-client:
         specifier: ^6.4.2
         version: 6.4.2
@@ -275,8 +275,8 @@ packages:
   get-tsconfig@4.10.0:
     resolution: {integrity: sha512-kGzZ3LWWQcGIAmg6iWvXn0ei6WDtV26wzHRMwDSzmAbcXrTEXxHy6IehI6/4eT6VRKyMP1eF1VqwrVUmE/LR7A==}
 
-  hono@4.7.6:
-    resolution: {integrity: sha512-564rVzELU+9BRqqx5k8sT2NFwGD3I3Vifdb6P7CmM6FiarOSY+fDC+6B+k9wcCb86ReoayteZP2ki0cRLN1jbw==}
+  hono@4.10.2:
+    resolution: {integrity: sha512-p6fyzl+mQo6uhESLxbF5WlBOAJMDh36PljwlKtP5V1v09NxlqGru3ShK+4wKhSuhuYf8qxMmrivHOa/M7q0sMg==}
     engines: {node: '>=16.9.0'}
 
   jose@6.0.10:
@@ -452,9 +452,9 @@ snapshots:
   '@esbuild/win32-x64@0.25.2':
     optional: true
 
-  '@hono/node-server@1.14.0(hono@4.7.6)':
+  '@hono/node-server@1.14.0(hono@4.10.2)':
     dependencies:
-      hono: 4.7.6
+      hono: 4.10.2
 
   '@opentelemetry/api@1.9.0': {}
 
@@ -519,7 +519,7 @@ snapshots:
     dependencies:
       resolve-pkg-maps: 1.0.0
 
-  hono@4.7.6: {}
+  hono@4.10.2: {}
 
   jose@6.0.10: {}
 
